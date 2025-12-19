@@ -1,10 +1,8 @@
 # dropbox-email-osint
-
-> **Español**: [README en Español](DROPBOX_README_ES.md)
-
 ![Dropbox OSINT Demo](Captura%20de%20pantalla%202025-12-19%200406416.png)
 
 A specialized OSINT automation tool for Dropbox user enumeration using email-based reconnaissance. This utility leverages Dropbox's internal sharing search API to identify registered accounts and extract profile metadata through authenticated session requests.
+> **Español**: [README en Español](DROPBOX_README_ES.md)
 
 ## Capabilities
 
@@ -96,3 +94,4 @@ Sort Key: -----V----3--F
 ## License
 
 MIT License
+
